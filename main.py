@@ -1,7 +1,12 @@
 # SPDX-License-Identifier: MIT
-"""Write the honest-excuse entry to /output/entry.txt."""
+"""Write the honest-excuse entry to /output/entry.txt.
 
-ENTRY = "I blocked three hours for it and Outlook filled them with four meetings about the blocking."
+Re-entry after round 2: the confession is now the folder of eleven
+files all named final_v2, and the confidence that picked the wrong
+one — a smaller, more believable failure than a crowded calendar.
+"""
+
+ENTRY = "I opened the folder, found eleven files named final_v2, and picked the wrong one with total confidence."
 
 import os
 
